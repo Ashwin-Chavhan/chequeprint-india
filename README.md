@@ -21,6 +21,10 @@
 
 <p align="center">
   <a href="https://github.com/Ashwin-Chavhan/chequeprint-india">GitHub Repository</a>
+  &nbsp;
+  <a href="https://chequeprint-india.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_Live-Demo-00C853?style=for-the-badge" alt="Live Demo" />
+  </a>
   •
   <a href="#-features">Features</a>
   •
