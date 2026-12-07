@@ -1,367 +1,819 @@
-ChequePrint India
-
-Fill. Align. Print. — On your own printer.
-
-A browser-based cheque-filling and printing application designed for Indian bank cheques. Select a bank, enter payment details, preview your cheque, calibrate printer alignment, and print using physical measurement-based layouts.
-
-Overview
-
-ChequePrint India simplifies the process of filling and printing Indian bank cheques directly from your browser.
-
-The application provides a guided workflow for selecting a bank and cheque format, entering payment information, adjusting printer alignment, and reviewing the final output before printing.
-
-It is designed to make cheque preparation more convenient while giving users control over printer positioning and print settings.
-
-Important accuracy notice
-
-The application uses CTS-2010 reference cheque dimensions (203.2 × 93.13 mm), but the field positions have not been physically measured and independently verified for every supported bank.
-
-Every listed bank format is currently a reference template and requires a test print. Always print on plain paper first, compare the result against your actual cheque leaf, and verify alignment before using a real cheque.
-
-Key Features
-Guided Cheque Printing Workflow
-
-A structured five-step process makes cheque preparation straightforward:
-
-Select Bank – Browse or search the supported Indian bank catalogue.
-Choose Format – Select the savings or current reference format.
-Enter Details – Add cheque date, payee, amount, and cheque type.
-Align Printer – Adjust horizontal and vertical printer positioning.
-Review & Print – Check the final preview, warnings, and print settings.
-Bank Catalogue
-Searchable catalogue of 20 Indian banks.
-Two reference formats per bank: savings and current.
-Consistent format selection across supported banks.
-Bank-specific physical measurements are not yet independently verified.
-Live Cheque Preview
-Real-time preview as cheque information changes.
-Clear representation of cheque fields.
-Amount and payee positioning checks.
-Final review before printing.
-Indian Currency Support
-Indian Rupee (INR) amount handling.
-Automatic amount-to-words conversion.
-Indian numbering system, including lakh and crore.
-Support for amounts containing up to two decimal places.
-Editable amount-in-words field with consistency validation.
-Cheque Type Support
+  
+# 🏦 ChequePrint India
 
-Depending on the selected reference format:
+<p align="center">
+  <img src="public/favicon.png" width="100" alt="ChequePrint India Logo" />
+</p>
 
-Self
-Bearer
-Order
-A/C Payee
-Printer Calibration
-Horizontal and vertical alignment adjustments.
-Fine adjustment increments of 0.5 mm.
-Separate calibration profiles for each printer and cheque format.
-Saved printer and alignment preferences.
-Test-print marks to help verify physical positioning.
-Print Validation
+<h3 align="center">Smart Indian Cheque Filling & Printing Platform</h3>
 
-Before printing, the application checks:
+<p align="center">
+  A modern browser-based application for preparing, aligning, and printing Indian bank cheques using your own printer.
+</p>
 
-Amount validity.
-Payee text fit.
-Amount-in-words consistency.
-Test-print status.
-Printer and alignment settings.
-Physical-Size Printing
-Print layout defined using millimetres and points.
-Reference cheque dimensions of 203.2 × 93.13 mm.
-Dedicated printable surface.
-Separation between the interactive preview and final print output.
-Designed for printing at 100% scale.
-Supported Banks
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-5.8-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/TanStack-Start-FF4154?style=for-the-badge" alt="TanStack Start" />
+  <img src="https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+</p>
 
-The current bank catalogue includes 20 Indian banks:
+<p align="center">
+  <a href="https://github.com/Ashwin-Chavhan/chequeprint-india">GitHub Repository</a>
+  •
+  <a href="#-features">Features</a>
+  •
+  <a href="#-installation--setup">Installation</a>
+  •
+  <a href="#-disclaimer">Disclaimer</a>
+</p>
 
-# Bank
+---
 
-01 State Bank of India
-02 HDFC Bank
-03 ICICI Bank
-04 Axis Bank
-05 Bank of Baroda
-06 Punjab National Bank
-07 Kotak Mahindra Bank
-08 Canara Bank
-09 Union Bank of India
-10 Indian Bank
-11 Bank of India
-12 Central Bank of India
-13 UCO Bank
-14 Bank of Maharashtra
-15 Indian Overseas Bank
-16 IndusInd Bank
-17 IDFC FIRST Bank
-18 Federal Bank
-19 RBL Bank
-20 Yes Bank
+## 📌 About The Project
 
-Each bank currently has two catalogue entries:
+**ChequePrint India** is a modern, browser-based cheque preparation and printing application designed to simplify the process of filling and printing Indian bank cheques.
 
-Savings reference format
-Current reference format
+The application provides a guided five-step workflow that allows users to:
 
-Note: These are reference catalogue entries, not production-verified bank-specific cheque templates. Actual cheque layouts may differ between banks and cheque books.
+1. Select a bank.
+2. Choose a cheque reference format.
+3. Enter payment details.
+4. Calibrate printer alignment.
+5. Review the final output before printing.
 
-How It Works
+With an interactive live preview, Indian Rupee amount conversion, printer-specific calibration settings, and measurement-based print layouts, the application offers a convenient way to prepare cheque information directly from a web browser.
 
-1. Select Your Bank
+Unlike conventional manual cheque filling, ChequePrint India helps users organize payment information and position printed content using adjustable printer settings.
 
-Choose your bank from the searchable catalogue or select one of the popular banks.
+---
 
-2. Select the Cheque Format
+## ✨ Project Highlights
 
-Choose the savings or current reference format that most closely matches your physical cheque leaf.
+| Feature | Description |
+|---|---|
+| 🏦 Bank Catalogue | 20 Indian bank reference entries |
+| 📄 Cheque Formats | Savings and current formats |
+| 👁️ Live Preview | Dynamic cheque preview |
+| 🇮🇳 INR Support | Indian Rupee formatting |
+| 🔤 Amount Conversion | Automatic amount-to-words conversion |
+| 🖨️ Printer Calibration | Horizontal and vertical alignment |
+| 📐 Physical Printing | Measurement-based print layout |
+| 💾 Local Persistence | Printer-specific saved settings |
+| ✅ Validation | Pre-print checks and warnings |
+| 🔒 Browser-Based | No application backend required |
 
-3. Enter Cheque Details
+---
 
-Enter the required payment information:
+## 🖥️ Application Screenshots
 
-Cheque date
-Payee name
-Amount in INR
-Cheque type
-Amount in words
+Explore the application's interface and its major features.
 
-The application automatically generates the amount in words. Users can edit it when necessary.
+### 🏠 Home Dashboard
 
-4. Calibrate Printer Alignment
+<p align="center">
+  <img src="public/Screenshot (510).png" width="100%" alt="ChequePrint India Dashboard" />
+</p>
 
-Print a test sheet on plain paper.
+<p align="center">
+  <b>Modern Dashboard</b><br/>
+  A clean interface for accessing the cheque preparation workflow.
+</p>
 
-Compare its positioning with your actual cheque leaf and adjust the horizontal and vertical alignment using 0.5 mm increments.
+### 🏦 Bank Selection
 
-Printer alignment settings are saved separately for each printer and cheque format.
+<p align="center">
+  <img src="public/Screenshot (511).png" width="90%" alt="Bank Selection Interface" />
+</p>
 
-5. Review and Print
+<p align="center">
+  Search and select from the supported Indian bank catalogue.
+</p>
 
-Review the cheque preview and validation warnings.
+### 🖊️ Cheque Details
 
-When ready:
+<p align="center">
+  <img src="public/Screenshot (512).png" width="90%" alt="Cheque Details Interface" />
+</p>
 
-Load the cheque correctly into your printer.
-Open the browser print dialog.
-Select 100% scale.
-Disable Fit to Page.
-Verify paper size and printer margins.
-Print only after confirming physical alignment.
-Cheque Dimensions & Accuracy
+<p align="center">
+  Enter cheque information with automatic amount conversion.
+</p>
 
-The application uses the following reference dimensions:
+### 👁️ Live Cheque Preview
 
-Property Measurement
-Width 203.2 mm
-Height 93.13 mm
-Width (inches) 8 inches
-Height (inches) 3⅔ inches
+<p align="center">
+  <img src="public/Screenshot (514).png" width="90%" alt="Live Cheque Preview" />
+</p>
 
-These dimensions are based on the CTS-2010 reference size used by the project.
+<p align="center">
+  Preview cheque details dynamically before printing.
+</p>
 
-Important Limitations
-Bank-specific field positions have not been physically measured and verified.
-Different banks and cheque books may have different field placements.
-Printer feed mechanisms and scaling settings can affect alignment.
-A live preview does not guarantee accurate physical placement.
-Every template requires physical test printing and alignment.
+### 🖨️ Printer Alignment
 
-The application does not reproduce bank logos, MICR lines, account details, signatures, or other bank security features.
+<p align="center">
+  <img src="public/Screenshot (513).png" width="90%" alt="Printer Alignment Interface" />
+</p>
 
-Always verify the printed output on plain paper before printing on an actual cheque leaf.
+<p align="center">
+  Adjust horizontal and vertical positioning with fine calibration controls.
+</p>
 
-Amount Validation & Formatting
+### 📄 Final Print Preview
 
-ChequePrint India supports Indian currency formatting and amount validation.
+<p align="center">
+  <img src="public/Screenshot (515).png" width="90%" alt="Final Cheque Print Preview" />
+</p>
 
-Supported Amount Range
-Currency: Indian Rupee (INR).
-Maximum supported amount: ₹99,99,99,999.99.
-Maximum decimal precision: Two decimal places.
-Minimum valid amount: Greater than zero.
-Amount in Words
+<p align="center">
+  Review the final printable layout before sending it to your printer.
+</p>
 
-The application uses Indian numbering conventions, including:
+---
 
-Thousand
-Lakh
-Crore
+## 🚀 Features
 
-The amount-in-words field is checked against the numeric amount.
+### 1. 🏦 Bank Selection & Reference Catalogue
 
-If manually edited wording does not match the automatically generated value, printing is blocked until the wording matches again.
+- Searchable catalogue of 20 Indian banks.
+- Separate savings and current reference formats.
+- Easy bank discovery and selection.
+- Structured bank and template management.
 
-Users can reset the field to restore the automatically generated wording.
+### 2. 🖊️ Smart Cheque Filling
 
-Privacy & Data Handling
+Enter the required cheque information through an intuitive interface.
 
-ChequePrint India is designed to handle cheque information directly in the browser.
+**Supported fields:**
 
-No account registration is required.
-Cheque details are processed within the browser.
-Cheque details are not sent to an application backend.
-Cheque details are not maintained as a saved cheque history.
-Printer names and alignment profiles are stored in browser local storage.
-Printer preferences remain specific to the browser and device.
+- Cheque date
+- Payee name
+- Amount in figures
+- Amount in words
+- Cheque type
 
-Clearing browser site data may remove saved printer and alignment settings.
+The live preview updates automatically when the entered details change.
 
-Technology Stack
+### 3. 👁️ Live Cheque Preview
 
-Built using modern React and TypeScript technologies.
+- Real-time cheque preview.
+- Dynamic updates based on user input.
+- Visual representation of cheque fields.
+- Payee text-fit validation.
+- Separate interactive preview and printable output.
 
-Technology Purpose
-React 19 User interface
-TypeScript Type-safe application development
-TanStack Start Full-stack React application framework
-TanStack Router File-based routing
-Vite Development and build tooling
-Tailwind CSS v4 Styling and responsive UI
-Lucide React Icon library
-Browser Print API / CSS Print functionality
-Local Storage Printer calibration preferences
-Getting Started
+### 4. 🇮🇳 Indian Currency Conversion
 
-Follow these steps to run ChequePrint India locally.
+The application supports Indian Rupee formatting and automatic conversion of numerical amounts into words.
 
-Prerequisites
+**Capabilities include:**
 
-Make sure you have installed:
+- INR amount formatting.
+- Automatic amount-to-words conversion.
+- Indian numbering conventions.
+- Lakh and crore support.
+- Decimal handling up to two places.
+- Editable amount-in-words field.
+- Amount consistency validation.
 
-Node.js (compatible with the project's dependencies)
-npm
-Git (optional)
+**Supported amount range:**
 
-1. Clone the Repository
-   bash
-   git clone <your-repository-url>
+```text
+₹0.01 – ₹99,99,99,999.99
+```
 
-Alternatively, download the project ZIP and extract it.
+Printing is blocked when manually edited amount wording does not match the automatically generated wording.
 
-2. Navigate to the Project Directory
-   bash
-   cd chequeprint-india
+### 5. 📋 Cheque Type Selection
 
-3. Install Dependencies
-   bash
-   npm install
+The application supports the following cheque types when available in the selected format:
 
-4. Start the Development Server
-   bash
-   npm run dev
+- Self
+- Bearer
+- Order
+- A/C Payee
 
-Open the local URL displayed in your terminal.
+### 6. 🖨️ Printer Calibration & Alignment
 
-Available Scripts
-Command Description
-npm run dev Start the development server
-npm run build Create a production build
-npm run build:dev Create a development-mode build
-npm run preview Preview the production build
-npm run lint Run ESLint
-npm run format Format project files using Prettier
-Project Structure
-text
+The printer calibration module helps users adjust the printable content according to their physical cheque leaf.
+
+**Calibration capabilities:**
+
+- Horizontal alignment adjustment.
+- Vertical alignment adjustment.
+- Fine adjustment increments of 0.5 mm.
+- Printer-specific alignment profiles.
+- Separate settings for each cheque format.
+- Persistent settings using browser local storage.
+- Test-print marks for physical alignment verification.
+
+### 7. 📐 Physical-Size Printing
+
+The printable layout uses physical measurement units to define cheque dimensions and field positioning.
+
+- Millimetre-based measurements.
+- Point-based print positioning.
+- Reference cheque dimensions.
+- Dedicated printable surface.
+- Print-specific CSS styling.
+- Separation of preview elements and printable content.
+
+### 8. ✅ Pre-Print Validation
+
+Before printing, the application performs checks related to:
+
+- Amount validity.
+- Payee text fit.
+- Amount-in-words consistency.
+- Test-print status.
+- Printer selection.
+- Alignment settings.
+
+These checks help identify potential problems before printing.
+
+---
+
+## 🏦 Supported Indian Banks
+
+The current reference catalogue contains 20 Indian banks.
+
+| No. | Bank Name |
+|:---:|---|
+| 01 | State Bank of India |
+| 02 | HDFC Bank |
+| 03 | ICICI Bank |
+| 04 | Axis Bank |
+| 05 | Bank of Baroda |
+| 06 | Punjab National Bank |
+| 07 | Kotak Mahindra Bank |
+| 08 | Canara Bank |
+| 09 | Union Bank of India |
+| 10 | Indian Bank |
+| 11 | Bank of India |
+| 12 | Central Bank of India |
+| 13 | UCO Bank |
+| 14 | Bank of Maharashtra |
+| 15 | Indian Overseas Bank |
+| 16 | IndusInd Bank |
+| 17 | IDFC FIRST Bank |
+| 18 | Federal Bank |
+| 19 | RBL Bank |
+| 20 | Yes Bank |
+
+Each bank currently has two reference catalogue entries:
+
+- Savings
+- Current
+
+> **Note:** These are reference catalogue formats, not independently measured or production-verified bank-specific cheque templates.
+
+---
+
+## ⚙️ How It Works
+
+ChequePrint India follows a structured five-step workflow.
+
+```text
+       STEP 01
+      Select Bank
+          |
+          ▼
+       STEP 02
+  Choose Cheque Format
+          |
+          ▼
+       STEP 03
+ Enter Cheque Details
+          |
+          ▼
+       STEP 04
+    Align Printer
+          |
+          ▼
+       STEP 05
+    Review & Print
+```
+
+### Step 01 — Select Bank
+
+Search the available bank catalogue and choose the bank whose cheque you want to prepare.
+
+### Step 02 — Choose Cheque Format
+
+Select the savings or current reference format that most closely matches your actual cheque leaf.
+
+### Step 03 — Enter Cheque Details
+
+Provide the date, payee name, amount, cheque type, and amount in words.
+
+The application automatically generates the amount in words.
+
+### Step 04 — Align Printer
+
+1. Print a test sheet on plain paper.
+2. Compare its positioning against your actual cheque leaf.
+3. Adjust horizontal and vertical alignment in 0.5 mm increments.
+4. Save your printer-specific calibration settings.
+
+The application saves calibration settings locally in the browser.
+
+### Step 05 — Review & Print
+
+Review the cheque information, check validation warnings, confirm printer settings, and use the browser print dialog.
+
+**Recommended printing settings:**
+
+- Print scaling: 100%.
+- Disable Fit to Page.
+- Verify paper size and orientation.
+- Confirm printer selection.
+- Test on plain paper before using an actual cheque leaf.
+
+---
+
+## 🏗️ System Architecture
+
+The application follows a modular frontend architecture that separates cheque data management, rendering, validation, calibration, and printing responsibilities.
+
+```text
+                   USER INTERFACE
+                         |
+                         ▼
+                FIVE-STEP WORKFLOW
+                         |
+          ┌──────────────┼──────────────┐
+          ▼              ▼              ▼
+     BANK DATA       CHEQUE DATA    PRINTER SETTINGS
+          |              |              |
+          ▼              ▼              ▼
+    BANK REGISTRY    AMOUNT LOGIC    CALIBRATION
+          |              |              |
+          └──────────────┼──────────────┘
+                         |
+                         ▼
+                  CHEQUE RENDERING
+                         |
+                  ┌──────┴──────┐
+                  ▼             ▼
+             LIVE PREVIEW   PRINT SURFACE
+                  |             |
+                  ▼             ▼
+              VALIDATION    PRINT STYLES
+                  |             |
+                  └──────┬──────┘
+                         |
+                         ▼
+                   BROWSER PRINT
+                         |
+                         ▼
+                   PHYSICAL OUTPUT
+```
+
+---
+
+## 🛠️ Technology Stack
+
+The project is developed using modern frontend technologies and a TypeScript-based application architecture.
+
+### Frontend Development
+
+| Technology | Purpose |
+|---|---|
+| React 19 | Component-based UI |
+| TypeScript 5.8 | Type-safe development |
+| TanStack Start | React application framework |
+| TanStack Router | Application routing |
+| Vite 8 | Development and build tooling |
+| Tailwind CSS v4 | Utility-first styling |
+| Lucide React | Icon library |
+
+### Browser & Printing Technologies
+
+| Technology | Purpose |
+|---|---|
+| Browser Print Dialog | Physical cheque printing |
+| CSS Print Styles | Print-specific styling |
+| Millimetres (mm) | Physical measurements |
+| Points (pt) | Print positioning |
+| Local Storage | Printer calibration persistence |
+
+---
+
+## 📂 Project Structure
+
+```text
 chequeprint-india/
 │
 ├── public/
-│ └── favicon.png
+│   └── favicon.png
+│
+├── screenshots/
+│   ├── home-dashboard.png
+│   ├── bank-selection.png
+│   ├── cheque-details.png
+│   ├── live-preview.png
+│   ├── printer-alignment.png
+│   └── final-print-preview.png
 │
 ├── src/
-│ ├── components/
-│ │ └── cheque/
-│ │ ├── ChequeLeaf.tsx
-│ │ └── PrintSurface.tsx
-│ │
-│ ├── data/
-│ │ └── cheque-registry.ts
-│ │
-│ ├── lib/
-│ │ └── cheque/
-│ │ ├── amount.ts
-│ │ ├── calibration.ts
-│ │ ├── render.ts
-│ │ ├── types.ts
-│ │ └── units.ts
-│ │
-│ ├── routes/
-│ │ ├── index.tsx
-│ │ └── __root.tsx
-│ │
-│ └── styles.css
+│   │
+│   ├── components/
+│   │   └── cheque/
+│   │       ├── ChequeLeaf.tsx
+│   │       └── PrintSurface.tsx
+│   │
+│   ├── data/
+│   │   └── cheque-registry.ts
+│   │
+│   ├── lib/
+│   │   └── cheque/
+│   │       ├── amount.ts
+│   │       ├── calibration.ts
+│   │       ├── render.ts
+│   │       ├── types.ts
+│   │       └── units.ts
+│   │
+│   ├── routes/
+│   │   ├── index.tsx
+│   │   └── __root.tsx
+│   │
+│   └── styles.css
 │
+├── .gitignore
+├── README.md
 ├── package.json
+├── package-lock.json
 ├── tsconfig.json
 └── vite.config.ts
+```
 
-Important Modules
-File Responsibility
-ChequeLeaf.tsx Interactive cheque preview
-PrintSurface.tsx Physical-size cheque print output
-cheque-registry.ts Bank catalogue and reference formats
-amount.ts INR validation and amount-to-words conversion
-calibration.ts Printer alignment and local storage
-render.ts Cheque field values and print validation
-types.ts TypeScript types and interfaces
-units.ts Millimetre, inch, and point conversions
-index.tsx Main cheque printing workflow
-__root.tsx Shared application shell
-styles.css Application styling and print styles
-Current Limitations & Future Improvements
+### Core Module Responsibilities
 
-The current version provides a functional cheque preparation and printing workflow. There are several opportunities for further development.
+| File | Responsibility |
+|---|---|
+| `ChequeLeaf.tsx` | Interactive cheque preview |
+| `PrintSurface.tsx` | Physical-size printable output |
+| `cheque-registry.ts` | Bank catalogue and reference templates |
+| `amount.ts` | INR validation and amount conversion |
+| `calibration.ts` | Printer alignment and local storage |
+| `render.ts` | Cheque rendering and print validation |
+| `types.ts` | TypeScript interfaces and application types |
+| `units.ts` | Measurement conversions |
+| `index.tsx` | Main cheque preparation workflow |
+| `__root.tsx` | Shared application shell |
+| `styles.css` | Global styling and print-specific CSS |
 
-Potential improvements include:
+---
 
-Physically measure and verify templates for individual banks.
-Introduce production-verified bank-specific cheque layouts.
-Add a template management interface.
-Improve printer calibration and verification workflows.
-Expand compatibility testing across printers and browsers.
-Add more bank formats where verified measurements are available.
-Introduce optional PDF export.
-Add automated tests for amount conversion and print positioning.
+## 💻 Installation & Setup
 
-These are potential future improvements, not features currently claimed as implemented.
+Follow these instructions to run the project locally.
 
-Security & Responsible Usage
+### Prerequisites
 
-ChequePrint India is intended as a convenience tool for preparing cheque payment details.
+Make sure you have installed:
 
-Users are responsible for:
+- [Node.js](https://nodejs.org/)
+- npm
+- [Git](https://git-scm.com/) (optional)
 
-Verifying cheque details before printing.
-Confirming the payee and amount.
-Testing printer alignment.
-Using genuine cheque leaves issued by their bank.
-Protecting their cheque information and printed documents.
+### 1. Clone the Repository
 
-The application does not generate valid bank-issued cheques or replace official banking processes.
+```bash
+git clone https://github.com/Ashwin-Chavhan/chequeprint-india.git
+```
 
-Disclaimer
+### 2. Navigate to the Project Directory
 
-ChequePrint India is an independent software project and is not affiliated with, endorsed by, or officially associated with any bank listed in the application.
+```bash
+cd chequeprint-india
+```
 
-All bank names are used solely to identify the reference cheque formats available in the catalogue.
+### 3. Install Dependencies
 
-The application is provided as-is. Printing accuracy depends on the actual cheque format, printer hardware, browser settings, and manual calibration.
+```bash
+npm install
+```
 
-Always verify the output before using an actual cheque leaf.
+### 4. Start the Development Server
 
-License
+```bash
+npm run dev
+```
 
-No open-source license has been specified yet.
+Open the local development URL displayed in your terminal.
 
-Add an appropriate LICENSE file before distributing the project under an open-source license.
+---
 
-<div align="center">
+## 📜 Available Scripts
 
-ChequePrint India
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm run build` | Generate production build |
+| `npm run build:dev` | Generate development-mode build |
+| `npm run preview` | Preview production build |
+| `npm run lint` | Run ESLint checks |
+| `npm run format` | Format project files using Prettier |
 
-Fill. Align. Print. — On your own printer.
+---
 
-Built with React, TypeScript & TanStack Start.
+## 📏 Cheque Dimensions & Printing Accuracy
 
-</div>
+The reference templates use the following dimensions:
+
+| Property | Measurement |
+|---|---:|
+| Width | 203.2 mm |
+| Height | 93.13 mm |
+| Width in inches | 8 inches |
+| Height in inches | 3⅔ inches |
+
+These dimensions are based on the CTS-2010 reference size used in the project.
+
+### ⚠️ Important Accuracy Notice
+
+The application does not currently contain physically measured and independently verified field positions for every supported bank.
+
+Actual cheque layouts may vary between banks and cheque books. Printer feed mechanisms, scaling, margins, and hardware differences can also affect alignment.
+
+**Therefore:**
+
+- All bank formats should be treated as reference templates.
+- Every format requires a physical test print.
+- Always compare test output against your actual cheque leaf.
+- Never assume the live preview guarantees physical printing accuracy.
+
+The printable layer contains entered cheque details. It does not reproduce bank logos, MICR lines, account details, signatures, or other bank security features.
+
+> **Important:** Always test on plain paper before printing on an actual cheque leaf.
+
+---
+
+## 🔐 Privacy & Data Handling
+
+ChequePrint India is designed to handle cheque information directly within the browser.
+
+### Privacy Characteristics
+
+- No user registration or login required.
+- No application backend required for cheque preparation.
+- Cheque details are processed in the browser.
+- Cheque information is not sent to an application backend.
+- Cheque details are not stored as a persistent cheque history.
+- Printer names and alignment profiles are stored using browser local storage.
+
+### Local Storage
+
+Printer configuration and calibration settings are stored locally in the browser.
+
+These settings are specific to the browser and device. Clearing browser site data may remove saved printer preferences and calibration profiles.
+
+---
+
+## ⚠️ Current Limitations
+
+The current version provides a complete cheque preparation workflow, but certain capabilities require further development and physical verification.
+
+- Bank-specific field measurements are not independently verified.
+- Production-verified cheque templates are not yet available.
+- Test printing is recommended but is not a mandatory hard requirement.
+- No administrative interface for creating or verifying bank templates.
+- No user authentication system.
+- No cloud database or cross-device synchronization.
+- Printing depends on browser print settings and the selected printer.
+
+---
+
+## 🔮 Future Enhancements
+
+Potential improvements planned for future versions:
+
+- Physically measured and verified bank-specific templates.
+- Dedicated cheque template management interface.
+- Advanced printer calibration and verification.
+- Expanded bank catalogue with verified formats.
+- PDF export functionality.
+- Improved cross-browser printing compatibility.
+- Automated testing for amount conversion and cheque positioning.
+- Enhanced print preview and validation.
+- Optional downloadable print reports.
+
+---
+
+## 🎯 Learning Outcomes
+
+This project demonstrates practical implementation of:
+
+- Modern React application development.
+- TypeScript and type-safe architecture.
+- Component-based UI development.
+- TanStack Start and application routing.
+- Indian currency conversion and validation.
+- Physical measurement-based print layouts.
+- Browser-based printing workflows.
+- Printer calibration and local storage.
+- Responsive frontend development.
+- Modular software architecture.
+
+---
+
+## 🔒 Security & Responsible Usage
+
+ChequePrint India is an independent cheque preparation tool.
+
+Users should verify all cheque information before printing and use genuine cheque leaves issued by their respective banks.
+
+The application does not generate bank-issued cheques, reproduce banking security features, or replace official banking procedures.
+
+---
+
+## 📌 Disclaimer
+
+ChequePrint India is an independent software project and is not affiliated with, sponsored by, or officially associated with any bank listed in the application.
+
+Bank names are referenced only to identify the available cheque reference formats.
+
+All cheque layouts are reference templates and should not be considered officially verified bank-specific templates.
+
+The application is provided as-is. Users are responsible for checking cheque details and verifying physical print alignment before using actual cheque leaves.
+
+---
+
+## 👨‍💻 Developer
+
+<p align="center">
+  <b>Ashwin Chavhan</b>
+  <br/>
+  Full-Stack Developer | MCA Student
+  <br/><br/>
+  <a href="https://github.com/Ashwin-Chavhan">
+    <img src="https://img.shields.io/badge/GitHub-Ashwin--Chavhan-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
+  </a>
+  <br/><br/>
+  <a href="https://github.com/Ashwin-Chavhan/chequeprint-india">
+    <img src="https://img.shields.io/badge/Project-ChequePrint%20India-blue?style=for-the-badge&logo=github" alt="Project Repository" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <h3 align="center">🏦 ChequePrint India</h3>
+  <b>Fill. Align. Print. — On your own printer.</b>
+  <br/><br/>
+  Built with ❤️ using React, TypeScript & TanStack Start.
+  <br/><br/>
+  ⭐ If you find this project interesting, consider giving it a star on GitHub!
+</p>
+
+## 📏 Cheque Dimensions & Printing Accuracy
+
+The reference templates use the following dimensions:
+
+| Property | Measurement |
+|---|---:|
+| Width | 203.2 mm |
+| Height | 93.13 mm |
+| Width in inches | 8 inches |
+| Height in inches | 3⅔ inches |
+
+These dimensions are based on the CTS-2010 reference size used in the project.
+
+### ⚠️ Important Accuracy Notice
+
+The application does not currently contain physically measured and independently verified field positions for every supported bank.
+
+Actual cheque layouts may vary between banks and cheque books. Printer feed mechanisms, scaling, margins, and hardware differences can also affect alignment.
+
+**Therefore:**
+
+- All bank formats should be treated as reference templates.
+- Every format requires a physical test print.
+- Always compare test output against your actual cheque leaf.
+- Never assume the live preview guarantees physical printing accuracy.
+
+The printable layer contains entered cheque details. It does not reproduce bank logos, MICR lines, account details, signatures, or other bank security features.
+
+> **Important:** Always test on plain paper before printing on an actual cheque leaf.
+
+---
+
+## 🔐 Privacy & Data Handling
+
+ChequePrint India is designed to handle cheque information directly within the browser.
+
+### Privacy Characteristics
+
+- No user registration or login required.
+- No application backend required for cheque preparation.
+- Cheque details are processed in the browser.
+- Cheque information is not sent to an application backend.
+- Cheque details are not stored as a persistent cheque history.
+- Printer names and alignment profiles are stored using browser local storage.
+
+### Local Storage
+
+Printer configuration and calibration settings are stored locally in the browser.
+
+These settings are specific to the browser and device. Clearing browser site data may remove saved printer preferences and calibration profiles.
+
+---
+
+## ⚠️ Current Limitations
+
+The current version provides a complete cheque preparation workflow, but certain capabilities require further development and physical verification.
+
+- Bank-specific field measurements are not independently verified.
+- Production-verified cheque templates are not yet available.
+- Test printing is recommended but is not a mandatory hard requirement.
+- No administrative interface for creating or verifying bank templates.
+- No user authentication system.
+- No cloud database or cross-device synchronization.
+- Printing depends on browser print settings and the selected printer.
+
+---
+
+## 🔮 Future Enhancements
+
+Potential improvements planned for future versions:
+
+- Physically measured and verified bank-specific templates.
+- Dedicated cheque template management interface.
+- Advanced printer calibration and verification.
+- Expanded bank catalogue with verified formats.
+- PDF export functionality.
+- Improved cross-browser printing compatibility.
+- Automated testing for amount conversion and cheque positioning.
+- Enhanced print preview and validation.
+- Optional downloadable print reports.
+
+---
+
+## 🎯 Learning Outcomes
+
+This project demonstrates practical implementation of:
+
+- Modern React application development.
+- TypeScript and type-safe architecture.
+- Component-based UI development.
+- TanStack Start and application routing.
+- Indian currency conversion and validation.
+- Physical measurement-based print layouts.
+- Browser-based printing workflows.
+- Printer calibration and local storage.
+- Responsive frontend development.
+- Modular software architecture.
+
+---
+
+## 🔒 Security & Responsible Usage
+
+ChequePrint India is an independent cheque preparation tool.
+
+Users should verify all cheque information before printing and use genuine cheque leaves issued by their respective banks.
+
+The application does not generate bank-issued cheques, reproduce banking security features, or replace official banking procedures.
+
+---
+
+## 📌 Disclaimer
+
+ChequePrint India is an independent software project and is not affiliated with, sponsored by, or officially associated with any bank listed in the application.
+
+Bank names are referenced only to identify the available cheque reference formats.
+
+All cheque layouts are reference templates and should not be considered officially verified bank-specific templates.
+
+The application is provided as-is. Users are responsible for checking cheque details and verifying physical print alignment before using actual cheque leaves.
+
+---
+
+## 👨‍💻 Developer
+
+<p align="center">
+  <b>Ashwin Chavhan</b>
+  <br/>
+  Full-Stack Developer | MCA Student
+  <br/><br/>
+  <a href="https://github.com/Ashwin-Chavhan">
+    <img src="https://img.shields.io/badge/GitHub-Ashwin--Chavhan-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
+  </a>
+  <br/><br/>
+  <a href="https://github.com/Ashwin-Chavhan/chequeprint-india">
+    <img src="https://img.shields.io/badge/Project-ChequePrint%20India-blue?style=for-the-badge&logo=github" alt="Project Repository" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <h3 align="center">🏦 ChequePrint India</h3>
+  <b>Fill. Align. Print. — On your own printer.</b>
+  <br/><br/>
+  Built with ❤️ using React, TypeScript & TanStack Start.
+  <br/><br/>
+  ⭐ If you find this project interesting, consider giving it a star on GitHub!
+</p>
